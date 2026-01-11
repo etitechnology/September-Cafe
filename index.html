@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>September Cafe | Where Secrets are Shared</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#e0bfb8",
+                        "accent-sienna": "#A0522D",
+                        "background-light": "#F9F6F1",
+                        "background-dark": "#1d1615",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Newsreader', serif;
+        }
+        .oval-mask {
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+        }
+        .masonry-item:nth-child(even) {
+            margin-top: 3rem;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-accent-sienna dark:text-primary transition-colors duration-700">
+<!-- Top Navigation -->
+<header class="fixed top-0 w-full z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/20">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 py-4 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent-sienna dark:text-primary">nest_eco</span>
+<h2 class="text-xl font-bold tracking-tight">September Cafe</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#the-nest">The Nest</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#menu">Menu</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#location">Westminster</a>
+</nav>
+<button class="bg-primary hover:bg-primary/80 text-accent-sienna px-6 py-2 rounded-full text-sm font-bold transition-all transform hover:scale-105">
+                Book a Table
+            </button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-[3000ms] scale-110 hover:scale-100" data-alt="Soft focus steam rising from a latte in a warm cafe" style="background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.4)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAuvZZ31AMSwQLqN7rP0YvutWBK36wPuKOwDmOwHQQREiXdzUL6YtSFx3npIm9jLPnigYiAfW3xmoBdBwd2x5DRtTKZScQ3FdIa2vdlDpgUvFxxz_24lpCN-xKZr3NT6DYnDw9hGbEJdtHFGG2qABTy7If7T4kx9nQ3B4q6fFiWqvaDmMtx8wCahyKJ_bkyY_NNlAwrAn0b4Op7vN89wKrEvd_C6_ZadOpsutxO7CBnznQlWwKySMyh1ZzkCqxzKHWhb5cjp3Rn6Ic');">
+</div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-4xl">
+<h1 class="text-white text-6xl md:text-8xl font-light italic mb-6 leading-tight">
+                    Where Secrets <br/>are Shared
+                </h1>
+<p class="text-white/90 text-lg md:text-xl font-normal mb-8 max-w-2xl mx-auto">
+                    A tranquil and upscale sanctuary nestled in the heart of Westminster.
+                </p>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-10 py-4 rounded-full text-lg font-medium hover:bg-white/20 transition-all">
+                    Discover More
+                </button>
+</div>
+</section>
+<!-- The Nest Section (Architecture) -->
+<section class="py-24 px-6 lg:px-24 max-w-7xl mx-auto" id="the-nest">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="flex flex-col gap-8 order-2 lg:order-1">
+<div class="flex gap-4">
+<div class="w-1/2 flex flex-col gap-4">
+<div class="w-full aspect-[4/5] bg-cover bg-center oval-mask" data-alt="Modern organic architecture with curved walls" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDU0y5yadSZBVxRWier9yeH7nCdIQ5u3cmCp1SgzOsvbUZtjnKm3drdXV9LNVCICwORuDD2udWWydOZp28N5MuuzPnsfXy1_K2z-YyrQF5ijuY1TxULCn9STwkULcs9D7HghWr0N6yb5IbbHs0XFs6v5wZZbAyH-BdOmDNjYPKHtDzGIzU74KSEOeg6K4xPrpDcaefhNx5hL3ZCZkGwgdddVx6Zp7hG63LFkWfocF8PEjlY-ONLX1N78ZHBvKVtnkAe3DrQCZIgzbA');"></div>
+<div class="w-full aspect-square bg-cover bg-center rounded-xl" data-alt="Soft beige interior seating area" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBwTrgLEOFpF1WBZukhOee1D5sP0IpLUysnc_JqnMogGdxSWr0HNCq4YWvQuCQJr461lXxcQektm6H-J97KEBOg1rqUs1GQ9DVzUaqX4mb1FKkkYgLVuGfaIami5n0ePwSKmvl4LfJW7LPDiyhETzoRcjNVtI4F_z9vAwdyWvHsk-tJJIb5yxqXX05-BP-dB2zpB__us4vHKaa42i28XfdLGQb0qaV5p7ZS-nNItXRoxlrLq3O2fvqeQ5snrG3JYoS9BHg9SgAIXe8');"></div>
+</div>
+<div class="w-1/2 pt-12">
+<div class="w-full aspect-[3/4] bg-cover bg-center oval-mask" data-alt="Minimalist wooden table with soft lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAwD8hFbLnsli73Zut89ye_jngXTBPB64rSSQBi7FZyMGxLquNsS5Qnv4JM2LDDscG8kLQAbUk0Gu7ICYQqjyQKWoXYzTPeExVnvl2ZFaEviL8AWxgUzlATVQ5wJ0E-_t7MfAU12iP0dOOeRlN5jYPyJYEthjjquBfnAStGyiWzbr7Tczfrp1y_z9UpT4uGvmUTPA0G8XePBS9CWFgcXDMCRoV_GURSizHQfh5A7HSWPEk5GXLWJSWGEV1jrlzEPbU42WAengjz59E');"></div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<span class="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">The Sanctuary</span>
+<h2 class="text-5xl font-bold mb-6 text-accent-sienna dark:text-primary">The Nest</h2>
+<p class="text-lg leading-relaxed mb-6 opacity-80">
+                        Inspired by the organic sanctuary of a nest, our architecture invites you to find solace in every curve and corner. We've curated a space that breathes, using oval-masked interiors and soft, diffused lighting to create an atmosphere of unparalleled tranquility.
+                    </p>
+<p class="text-lg leading-relaxed opacity-80 mb-8">
+                        Every material, from the hand-applied plaster to the reclaimed oak, was chosen to evoke a sense of grounding and warmth amidst the city bustle.
+                    </p>
+<div class="flex items-center gap-4 border-t border-primary/30 pt-8">
+<div>
+<p class="font-bold text-2xl">70</p>
+<p class="text-xs uppercase tracking-tighter opacity-60">Minute Dining</p>
+</div>
+<div class="h-10 w-px bg-primary/30 mx-4"></div>
+<p class="text-sm italic italic">Ensuring every guest finds their moment of peace.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Menu Section (Asymmetrical Masonry) -->
+<section class="py-24 bg-primary/10 dark:bg-background-dark/50" id="menu">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold mb-4">Signature Selection</h2>
+<p class="max-w-xl mx-auto opacity-70">A curate menu blending traditional flavors with modern floral notes.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
+<!-- Item 1 -->
+<div class="masonry-item group">
+<div class="overflow-hidden rounded-xl mb-6">
+<div class="aspect-[3/4] bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Bowl of Rose Udon with delicate floral garnishes" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBOLc3a_C6WhRLxAvhTln-iUO1ova2y6iQYuxywTqW7XnKV9Yn0ccqkSn5Yq25y5AEU474m2wjLzvLMKh70P2YXgV2cjRJoNJhaq4fiYsDkslQ9R7AO-KmmytftTrzcSjCiqJbEKMJ2P8LlamI0mV_S8VnI_sFzCu_B0J2vVkt1KQdoxtX2_DC6vlxZB0QwwjaLeEHssNLf4L2-LjJJZOInyBPb00hK_mes1JON2pjw24MDcquNUjQzfTarGJyZIi27IrDWH7BsEiI');"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Rose Udon</h3>
+<p class="text-sm opacity-70">Delicate floral notes with savory depth</p>
+</div>
+<span class="font-medium">£18</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="masonry-item group">
+<div class="overflow-hidden rounded-xl mb-6">
+<div class="aspect-[3/4] bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Glass of Black Sesame Latte with layered texture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC6kdd6a2EbOYrZK_ldAujNxwtOmW0zIPEkLXZtN8j4rvr7blqww6BKlWBt32c_X8ZYC6Oj7a-XSMLrXPhqL82usvZUoesQSe_z9pHk7gJ0otcrd9iC4oY2qRiYHpYEpeJF3F5fgbw8pUNOCgzT8fyc7jiabAGavaC5koUkz6oKUrdvwG9WpnWxCWk5lP2m7sPb460z15jtLicyLghwsYubuI7Mj6mcD1GQLeUthBkpNnTKntiIbmP3Tt7Pvs_GbnoEmBi8ajoGxr0');"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Black Sesame Latte</h3>
+<p class="text-sm opacity-70">Rich, nutty, and velvety texture</p>
+</div>
+<span class="font-medium">£7</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="masonry-item group">
+<div class="overflow-hidden rounded-xl mb-6">
+<div class="aspect-[3/4] bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Assorted handcrafted daily pastries" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZ9xZLzFM5vnDDVgkXP6uJmDtsiOVFaMctlr3A65EmL1wbX_SzII7nZNTg-zr6lLwJr62g2Dlo4frEDEXILNxMhqwohLm0B4uxzAdb4ORP5He3BujNV-DZKCQvdh-qMtetgr5jirfJrbDDGzBrnqZKEkaNMs7_hm76psSQMrJ0_RUcxjvvtG17m1RafZV6zrPN8wmRtuI-mMRwxgxJlkcP3Y-Kon0jWmPEiJfR9lN9AN_xx9912zUWpNm7G2qhq6WIlDSoK9cx3Sg');"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Specialty Pastries</h3>
+<p class="text-sm opacity-70">Hand-crafted daily in our kitchen</p>
+</div>
+<span class="font-medium">£6</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Instagram Carousel Section -->
+<section class="py-24 overflow-hidden">
+<div class="px-6 lg:px-12 mb-10 flex justify-between items-end max-w-7xl mx-auto">
+<div>
+<h2 class="text-3xl font-bold">@septembercafe</h2>
+<p class="opacity-60 italic">Share your moments in the nest</p>
+</div>
+<a class="text-sm font-bold border-b border-accent-sienna pb-1" href="#">Follow Us</a>
+</div>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar px-6 lg:px-12">
+<div class="flex-none w-64 aspect-square rounded-xl bg-cover bg-center" data-alt="Instagram shot of coffee cup" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByxjbJgK78a0Hm8J1uZVRlmkZH-tTzdM7mzdYaz_QZvyNOK7lxKul4-PaEz48F09Hs5f82PVb6sqG9Np6jhYd-uSsMgBHUvsdctCVF-qlGHpLX9zwJgFam0TvOPeyETWPayhdfV_mEcZdK6x3B0QoorSQTAx419ZAB9zWY8barbp9kKGyM9y4QB54dxtd8sJ1xUCy9lzXzxbngD7QY3YqJSsLvtOhk2k-va9y8QJDzRIJ6AeuajwV5I90iqBQsySV4k0LNtbmuZFM')"></div>
+<div class="flex-none w-64 aspect-square rounded-xl bg-cover bg-center" data-alt="Instagram shot of minimalist interior" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDfpSxS-B1iv2N2pJZmUBNc9fIIvUgraDJaSphcDOtSZzZx2i7ozHStesvkRZOPJc-uNXmnIIcuCrx7Mvrw4eZ-H-ActnqRJmIVW1E48AcNaTIwwqzIgf36b1JjPKrg6mO90I4Z55SmvZaPzXC7XlLptk72wJVb3XBu6ssmXLQsXCWWuhw9HvRf0hNyDaaw1ccYBCDsnw5dUzhEaPLKv74HJbpg0VUIk_6fpuMLrHWNE5v8AT6507Kptb1LEKHSHKUSsdE_G7i1nxE')"></div>
+<div class="flex-none w-64 aspect-square rounded-xl bg-cover bg-center" data-alt="Instagram shot of pastry close up" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC6dPfMS-xZomSaqppOopolAHVF4QKviy1nAQGpEfyw1StDiGwFA2vSxPetPYrp1lki1K41TA8ex-4YiUkyTjGYxwtSaOAffOW_6x7SFIF7qTDXLjIQtlWDE6Dxm7fFsBSdEpuucW23BfR0MBD5WSN3G8dD3rTJ_hSGZB_dabAYTzrISYq6VWydacl2p72QRQ0x0UU-zv3wt4fxDHOYFji8fDcKLw6Qg6cfPGMBgoQ5AKfJtm-1M1J2P0MUhYoRTAdmqnk7RBatSsc')"></div>
+<div class="flex-none w-64 aspect-square rounded-xl bg-cover bg-center" data-alt="Instagram shot of barista pouring coffee" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuClbo3pkKULnnAT6IBUk7H-RQBsCUE8BmQbVh_D_2jHRwNiTwTMToN4W4-sRpbihMsHlltXnKn6evdHLvJjzoGXDpX2hZiS9xJ_4GCPF8Bcyo-OUm4fY0FA0i12-RvH1k0YHQnkZRJed2lU5r-Ou4IJmU81_mKS_c1ZBiIStT54NF0aoWUIsqVZVQc34MlPesLRL5mWVzdZMWJ9JU_oW8bpeaDzeIUJiHbbDdD4YZhNYBY0eKaj-WXXU4REWU10yqs2OE71Ac3YdzU')"></div>
+<div class="flex-none w-64 aspect-square rounded-xl bg-cover bg-center" data-alt="Instagram shot of exterior cafe window" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7cvcNp0T2jz2-45B-_trIppnGVH0rhaSPdVk7EGsKW6y01rcYnEo-LKP1RJUotuf1ohxBC1ROr4qqJ8TwFcziRmfevy6PllptVhxYJG-jV6HK-Z-ANEGO6RCvDS5-nm2xpDiviSpS531_Xccradmbutst5kGK9chjzPGTEAKj33kJWcnhcv-c-6b46c139sVWQ6H4ThWXjEYXXdhNvFpO07xHdb1jNY3SV3PXAX7DBY1O2Fi3QAdmi6x3k7GBf6pOh8USse-L_yE')"></div>
+<div class="flex-none w-64 aspect-square rounded-xl bg-cover bg-center" data-alt="Instagram shot of friends at cafe" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAn4i4HKozt_HkXVPaCA_0xKDcpyd5-XOG8abrQksHAkipSqkOYja3gIOoiiC1zrP-6optlT5uVgdyXATWTJYdymEONhJLSQ6dBByzTHaVpkLAo5PZkgKt8w9JiMrEur0dR8dKx-oFIbPtXO6e_oJtcmp7dfrEetIpyOmxkJiIqdwRryRw8Y4y34yb683yRJXO_qkDnVSAsX_A0eV7I-qEM8sXSsn3Lw7324-fJgbqexvbniBBKzjPpXf8PFNlqf6SPHhuwXlsEuwE')"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark/80 pt-20 pb-10 px-6 lg:px-12 border-t border-primary/20" id="location">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent-sienna dark:text-primary">nest_eco</span>
+<h2 class="text-xl font-bold tracking-tight">September Cafe</h2>
+</div>
+<p class="text-sm opacity-70 leading-relaxed">
+                    A destination for those who seek tranquility and refined taste in the heart of the city.
+                </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">brand_awareness</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">public</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">mail</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-sm uppercase tracking-widest">Location</h4>
+<address class="not-italic text-sm opacity-70 flex flex-col gap-2">
+<p>12 Victoria Street</p>
+<p>Westminster, London</p>
+<p>SW1H 0ET</p>
+<div class="mt-4 flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<a class="hover:underline" data-location="London" href="#">View on Map</a>
+</div>
+</address>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-sm uppercase tracking-widest">Hours</h4>
+<ul class="text-sm opacity-70 flex flex-col gap-2">
+<li class="flex justify-between"><span>Mon - Fri</span> <span>08:00 - 19:00</span></li>
+<li class="flex justify-between"><span>Sat - Sun</span> <span>09:00 - 20:00</span></li>
+</ul>
+<div class="mt-6 p-4 bg-primary/10 rounded-lg text-xs italic">
+                    Note: We operate a 70-minute dining limit during peak hours to ensure all guests can experience the Nest.
+                </div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-sm uppercase tracking-widest">Reservations</h4>
+<p class="text-sm opacity-70 mb-6">We recommend booking in advance for weekend visits.</p>
+<button class="w-full bg-accent-sienna text-white py-3 rounded-full text-sm font-bold hover:bg-accent-sienna/90 transition-colors">
+                    Book Your Table
+                </button>
+</div>
+</div>
+<div class="max-w-7xl mx-auto border-t border-primary/10 pt-10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs opacity-50 uppercase tracking-widest">
+<p>© 2024 September Cafe. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<!-- Fixed Booking Button (Mobile/Scroll) -->
+<div class="fixed bottom-8 right-8 z-40 md:hidden">
+<button class="size-14 bg-primary text-accent-sienna rounded-full shadow-xl flex items-center justify-center">
+<span class="material-symbols-outlined">calendar_month</span>
+</button>
+</div>
+</body></html>
